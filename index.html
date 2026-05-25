@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDFConverter: Local PDF Export Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1a1f36;
+      --muted: #5b6475;
+      --accent: #2563eb;
+      --border: #dbe3f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .hero {
+      padding: 32px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 18px 60px rgba(37, 99, 235, 0.08);
+    }
+
+    h1, h2 {
+      margin: 0 0 12px;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 28px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <p>Support Page</p>
+      <h1>PDFConverter: Local PDF Export</h1>
+      <p>PDFConverter: Local PDF Export is a privacy-focused iPhone app for scanning documents, working with local PDF files, and exporting document content in a more usable format.</p>
+      <p>All processing is performed on device. The app does not require account sign-in to use core features.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Features</h2>
+        <ul>
+          <li>Import PDF files from the Files app</li>
+          <li>Scan paper documents into PDF using Apple&apos;s system scanner</li>
+          <li>Export document content as a .docx file</li>
+          <li>Preserve page visuals and include editable extracted text when available</li>
+          <li>Share files through the iOS share sheet</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Privacy</h2>
+        <ul>
+          <li>Files are processed locally on the device</li>
+          <li>No server upload is required for document processing</li>
+          <li>No account registration is required</li>
+          <li>No behavioral tracking or third-party analytics are enabled</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Support Contact</h2>
+        <p>For product questions, bug reports, or review follow-up, contact:</p>
+        <p><a href="mailto:wasedchildren@gmail.com">wasedchildren@gmail.com</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Notes</h2>
+        <p>For complex layouts, scanned pages, tables, or image-heavy PDFs, exported documents may include page previews together with editable extracted text rather than reproducing the exact original layout.</p>
+      </article>
+    </section>
+
+    <p class="footer">
+      Privacy Policy:
+      <a href="./privacy.html">View Privacy Policy</a>
+    </p>
+  </main>
+</body>
+</html>
